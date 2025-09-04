@@ -65,10 +65,7 @@ The pipeline follows a structured sequence of steps:
 | Stage                  | Image |
 |-------------------------|-------|
 | Original Input          | ![Original](/src/input/1.png) |
-| CLAHE Enhanced          | (placeholder) |
-| Anisotropic Diffusion   | (placeholder) |
-| Directional Filtered    | (placeholder) |
-| Final Binary Vein Map   | ![Final](/src/output/all.png) |
+| Output Images           | ![Final](/src/output/all.png) |
 
 *(You can replace placeholders with actual intermediate images.)*
 
