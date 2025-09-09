@@ -1,5 +1,5 @@
 % Read the input image
-img = imread('/src/input/1.png');
+img = imread('images/1.png');
 
 % Convert to grayscale if the image is in RGB
 if size(img, 3) == 3

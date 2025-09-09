@@ -67,7 +67,6 @@ The pipeline follows a structured sequence of steps:
 | Original Input          | ![Original](/src/input/1.png) |
 | Output Images           | ![Final](/src/output/all.png) |
 
-*(You can replace placeholders with actual intermediate images.)*
 
 ---
 
